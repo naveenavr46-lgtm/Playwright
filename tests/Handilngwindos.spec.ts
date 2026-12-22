@@ -21,7 +21,6 @@ test('window handeling single page',async({page})=>{
 
 
 
-
 //page --> locator click --> one tab/a new window open (popup)
 //page --> represents tab 1 --> https://letcode.in/window
 //newPage --> represents tab 2 --> https://letcode.in/test
